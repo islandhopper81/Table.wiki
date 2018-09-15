@@ -5,3 +5,8 @@ These are the table-like objects that I have investigated thus far:
 * [Text::Table](https://metacpan.org/pod/Text::Table)
 * [APR::Table](https://perl.apache.org/docs/2.0/api/APR/Table.html)
 * [Math::MatrixReal](https://metacpan.org/pod/release/LETO/Math-MatrixReal-1.9/MatrixReal.pm)
+* [Text::PORE::Table](https://metacpan.org/pod/release/ZTANG/Text-PORE-1.02/PORE/Table.pm)
+* [Alzabo::Table](https://metacpan.org/pod/release/DROLSKY/Alzabo-0.92/lib/Alzabo/Table.pm)
+* [Spreadsheet::WriteExcel](https://metacpan.org/pod/release/JMCNAMARA/Spreadsheet-WriteExcel-2.37/lib/Spreadsheet/WriteExcel.pm)
+* [Data::Tabular](https://metacpan.org/pod/Data::Tabular)
+* When you search for CSV in Meta::CPAN there are tons of hits
