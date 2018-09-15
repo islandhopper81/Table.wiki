@@ -1,0 +1,1 @@
+There are countless implementations for table-like objects in Perl.  This wiki page highlights how Table compares to other table-like objects in Perl.
